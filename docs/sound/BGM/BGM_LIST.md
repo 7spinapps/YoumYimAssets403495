@@ -21,3 +21,6 @@ Named tracks that were renamed to the `bgmNN.mp3` scheme. Transcripts reference 
 | bgm116.mp3 | The End of All Things — Famine's Final Form Battle Theme | ch-3_14e (final battle vs Famine's final form, ch3-14-005, set on the closeVN line; replaced bgm99) |
 | bgm117.mp3 | The Undying Knight — Kuro's Battle Theme | — (not used yet) |
 | bgm118.mp3 | The Maw Beyond — Lahabrea's Calamity Unleashed Theme | — (not used yet) |
+| bgm119.mp3 | Awakening in an Unknown World | Storyline2 ch-1_1 (Scene 1, waking in the forest) |
+| bgm120.mp3 | Wandering Through Forestspire | Storyline2 ch-1_1 (Scene 2, the forest trail and meeting Erda) |
+| bgm121.mp3 | A Place to Begin Again | Storyline2 ch-1_1 (Scenes 3–4, the hidden village and Erda's home) |
