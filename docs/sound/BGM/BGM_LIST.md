@@ -24,3 +24,4 @@ Named tracks that were renamed to the `bgmNN.mp3` scheme. Transcripts reference 
 | bgm119.mp3 | Awakening in an Unknown World | Storyline2 ch-1_1 (Scene 1, waking in the forest) |
 | bgm120.mp3 | Wandering Through Forestspire | Storyline2 ch-1_1 (Scene 2, the forest trail and meeting Erda) |
 | bgm121.mp3 | A Place to Begin Again | Storyline2 ch-1_1 (Scenes 3–4, the hidden village and Erda's home) |
+| bgm122.mp3 | The Golden Arrival (BGM_PRO_01) | Storyline2 intro slideshow (prologue "The Light Beyond the Heavens", 0:00–3:30, no loop) |
