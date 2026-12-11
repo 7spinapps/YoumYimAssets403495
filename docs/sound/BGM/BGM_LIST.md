@@ -25,3 +25,7 @@ Named tracks that were renamed to the `bgmNN.mp3` scheme. Transcripts reference 
 | bgm120.mp3 | Wandering Through Forestspire | Storyline2 ch-1_1 (Scene 2, the forest trail and meeting Erda) |
 | bgm121.mp3 | A Place to Begin Again | Storyline2 ch-1_1 (Scenes 3–4, the hidden village and Erda's home) |
 | bgm122.mp3 | The Golden Arrival (BGM_PRO_01) | Storyline2 intro slideshow (prologue "The Light Beyond the Heavens", 0:00–3:30, no loop) |
+| bgm123.mp3 | A New Day in Forestspire | Storyline2 ch-1_2 (Scene 1, meeting Jesus at the village training ground) |
+| bgm124.mp3 | Lessons of the World | Storyline2 ch-1_2 (Scene 2, Erda's first magic lesson) |
+| bgm125.mp3 | The Discipline of Training | Storyline2 ch-1_2 (Scene 3 weapons training with Jesus; Scene 4 training montage) |
+| bgm126.mp3 | Echoes of Another Life | Storyline2 ch-1_2 (Scene 6, Nem's dream) |
