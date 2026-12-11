@@ -12,3 +12,5 @@ Original file names of the prologue images (transcript/Storyline2/en/prologue.js
 | 6.png | Heavenly Light Over Babylonian City.png |
 | 7.png | Untouched Mountain Forest Panorama.png |
 | 8.png | Golden Light Over the Mountain Valley.png |
+| 9.png | The World of Youmyim (without Label).png |
+| 10.png | The World of Youmyim.png |
