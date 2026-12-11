@@ -8,3 +8,4 @@ Original file names of the Chapter 2 backgrounds (transcript/Storyline2/en/ch-1_
 | 2.png | Forest Clearing for Magic Practice.png | BG 04 |
 | 3.png | Training Practice Area.png | BG 03 |
 | 4.png | Erda's Shelter Interior at Night.png | BG 05 |
+ 
