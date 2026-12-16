@@ -29,3 +29,4 @@ Named tracks that were renamed to the `bgmNN.mp3` scheme. Transcripts reference 
 | bgm124.mp3 | Lessons of the World | Storyline2 ch-1_2 (Scene 2, Erda's first magic lesson) |
 | bgm125.mp3 | The Discipline of Training | Storyline2 ch-1_2 (Scene 3 weapons training with Jesus; Scene 4 training montage) |
 | bgm126.mp3 | Echoes of Another Life | Storyline2 ch-1_2 (Scene 6, Nem's dream) |
+| bgm127.mp3 | Under the Emperor's Shadow | Storyline2 ch-1_3b (Scenes 3–4, Gindel village and market; script name "A Town Under Oppression") |
