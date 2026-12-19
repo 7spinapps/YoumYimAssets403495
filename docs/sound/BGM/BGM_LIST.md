@@ -30,3 +30,5 @@ Named tracks that were renamed to the `bgmNN.mp3` scheme. Transcripts reference 
 | bgm125.mp3 | The Discipline of Training | Storyline2 ch-1_2 (Scene 3 weapons training with Jesus; Scene 4 training montage) |
 | bgm126.mp3 | Echoes of Another Life | Storyline2 ch-1_2 (Scene 6, Nem's dream) |
 | bgm127.mp3 | Under the Emperor's Shadow | Storyline2 ch-1_3b (Scenes 3–4, Gindel village and market; script name "A Town Under Oppression") |
+| bgm128.mp3 | Imperial Knights (BGM 02) | Storyline2 ch-1_4 (Scene 1, the guards draw on Kazuma and the fight) |
+| bgm129.mp3 | A Rebel in the Shadows (BGM 03) | Storyline2 ch-1_4b (Scenes 2–3, Kuro's rescue and the walk to Ashveil; script name "Wandering Through the Forest") |
