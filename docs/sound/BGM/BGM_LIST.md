@@ -29,6 +29,9 @@ Named tracks that were renamed to the `bgmNN.mp3` scheme. Transcripts reference 
 | bgm124.mp3 | Lessons of the World | Storyline2 ch-1_2 (Scene 2, Erda's first magic lesson) |
 | bgm125.mp3 | The Discipline of Training | Storyline2 ch-1_2 (Scene 3 weapons training with Jesus; Scene 4 training montage) |
 | bgm126.mp3 | Echoes of Another Life | Storyline2 ch-1_2 (Scene 6, Nem's dream) |
-| bgm127.mp3 | Under the Emperor's Shadow | Storyline2 ch-1_3b (Scenes 3–4, Gindel village and market; script name "A Town Under Oppression") |
+| bgm127.mp3 | Under the Emperor's Shadow | Storyline2 ch-1_3b (Scenes 3–4, Gindel village and market; script name "A Town Under Oppression"), ch-1_5/5b/5c (Vestra streets outside the confrontations) |
 | bgm128.mp3 | Imperial Knights (BGM 02) | Storyline2 ch-1_4 (Scene 1, the guards draw on Kazuma and the fight) |
 | bgm129.mp3 | A Rebel in the Shadows (BGM 03) | Storyline2 ch-1_4b (Scenes 2–3, Kuro's rescue and the walk to Ashveil; script name "Wandering Through the Forest") |
+| bgm130.mp3 | The Rebellion's Hideout | Storyline2 ch-1_4b (Scenes 4–5, the mine tunnels and the rebel base; replaced bgm121 there), ch-1_5 (Scenes 1–2 map chamber), ch-1_5c (Scene 3 return to Ashveil) |
+| bgm131.mp3 | Defiance in the Streets | Storyline2 ch-1_5 / 5b (Vestra, from Kazuma's and Rolan's challenges through each street battle) |
+| bgm132.mp3 | The Ominous Card | Storyline2 ch-1_5c (Scene 5, the tarot chamber and The Tower) |
