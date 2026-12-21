@@ -34,6 +34,7 @@ Named tracks that were renamed to the `bgmNN.mp3` scheme. Transcripts reference 
 | bgm129.mp3 | A Rebel in the Shadows (BGM 03) | Storyline2 ch-1_4b (Scenes 2–3, Kuro's rescue and the walk to Ashveil; script name "Wandering Through the Forest") |
 | bgm130.mp3 | The Rebellion's Hideout | Storyline2 ch-1_4b (Scenes 4–5, the mine tunnels and the rebel base; replaced bgm121 there), ch-1_5 (Scenes 1–2 map chamber), ch-1_5c (Scene 3 return to Ashveil) |
 | bgm131.mp3 | Defiance in the Streets | Storyline2 ch-1_5 / 5b (Vestra, from Kazuma's and Rolan's challenges through each street battle) |
-| bgm132.mp3 | The Ominous Card | Storyline2 ch-1_5c (Scene 5, the tarot chamber and The Tower), ch-1_6 (Scene 2 tarot chamber; Scene 3 from Damien drawing his card to the battle) |
+| bgm132.mp3 | The Ominous Card | Storyline2 ch-1_5c (Scene 5, the tarot chamber and The Tower), ch-1_6 (Scene 2 tarot chamber) |
 | bgm133.mp3 | A Fox in the Shadows | Storyline2 ch-1_6 (Scene 1, Klein's arrival at the moonlit clearing) |
 | bgm134.mp3 | Echoes of the Fallen | Storyline2 ch-1_6 (Scene 3, Kuro and Damien's confrontation), ch-1_6b (Scene 4, Yida's reflection through the chapter ending; script name "Echoes of Resistance") |
+| bgm135.mp3 | Prophet of the Tower | Storyline2 ch-1_6 (Scene 3, from Damien drawing his card through the Damien card battle; script name "Boss Battle — Damien") |
