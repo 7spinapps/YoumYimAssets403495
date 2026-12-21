@@ -38,3 +38,7 @@ Named tracks that were renamed to the `bgmNN.mp3` scheme. Transcripts reference 
 | bgm133.mp3 | A Fox in the Shadows | Storyline2 ch-1_6 (Scene 1, Klein's arrival at the moonlit clearing) |
 | bgm134.mp3 | Echoes of the Fallen | Storyline2 ch-1_6 (Scene 3, Kuro and Damien's confrontation), ch-1_6b (Scene 4, Yida's reflection through the chapter ending; script name "Echoes of Resistance") |
 | bgm135.mp3 | Prophet of the Tower | Storyline2 ch-1_6 (Scene 3, from Damien drawing his card through the Damien card battle; script name "Boss Battle — Damien") |
+| bgm136.mp3 | A Court of Indulgence | Storyline2 ch-1_7 (Scene 1, the nobles' courtyard and Yida's performance) |
+| bgm137.mp3 | Secrets in the Dark | Storyline2 ch-1_7 (Scene 2, the spy contact in the cellar) |
+| bgm138.mp3 | Imperial Pursuit | Storyline2 ch-1_7 (Scene 3, the patrol encounter through the Imperial Patrol card battle) |
+| bgm139.mp3 | A Resolve Rekindled | Storyline2 ch-1_7b (chapter ending) |
