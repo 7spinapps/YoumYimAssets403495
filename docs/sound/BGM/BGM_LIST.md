@@ -41,4 +41,9 @@ Named tracks that were renamed to the `bgmNN.mp3` scheme. Transcripts reference 
 | bgm136.mp3 | A Court of Indulgence | Storyline2 ch-1_7 (Scene 1, the nobles' courtyard and Yida's performance) |
 | bgm137.mp3 | Secrets in the Dark | Storyline2 ch-1_7 (Scene 2, the spy contact in the cellar) |
 | bgm138.mp3 | Imperial Pursuit | Storyline2 ch-1_7 (Scene 3, the patrol encounter through the Imperial Patrol card battle) |
-| bgm139.mp3 | A Resolve Rekindled | Storyline2 ch-1_7b (chapter ending) |
+| bgm139.mp3 | A Resolve Rekindled | Storyline2 ch-1_7b (chapter ending), ch-1_8 (Scenes 1–2; script name "A Rekindled Resolve") |
+| bgm140.mp3 | Tactical Preparation | Storyline2 ch-1_8 (Scene 3, the assault plan) |
+| bgm141.mp3 | Imperial Resolve | Storyline2 ch-1_8 (Scene 4, Klein and the Crimson Knights) |
+| bgm142.mp3 | A Shadow Approaches | Storyline2 ch-1_8 (Scene 5, Ian and Damien on the balcony) |
+| bgm143.mp3 | Suspicion in the Dark | Storyline2 ch-1_8 (Scene 6, Damien reads the sealed letter, until the stabbing) |
+| bgm144.mp3 | Death | Storyline2 ch-1_8 (Scene 6, after Damien falls, until the bloodied Death card) |
