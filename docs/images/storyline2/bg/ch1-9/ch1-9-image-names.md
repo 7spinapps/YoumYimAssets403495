@@ -1,0 +1,18 @@
+# Storyline2 ch1-9 image names
+
+Original file names of the Chapter 9 backgrounds (transcript/Storyline2/en/ch-1_9.json, 9b, 9c, 9d), numbered by first appearance.
+
+| File | Original name | Script |
+|------|---------------|--------|
+| 1.png | Lower Capital Sewer Entrance.png | Scene 1; bg of battle sl2-ch1-9-001 |
+| 2.png | Solomon Capital Sewers.png | Scene 2 |
+| 3.png | Guard House Cellar.png | Scene 2, the teams split |
+| 4.png | Guard House Interior.png | Scene 3 |
+| 5.png | Noble Garden During the Festival.png | Scene 4 |
+| 6.png | A Long-Awaited Reunion.png | Scene 4 CG-06 (sprite-less) |
+| 7.png | Royal Palace Upper Corridor - other.png | Scene 5 before the ambush passage; Scene 9 |
+| 8.png | Royal Palace Upper Corridor - Ambushed Passage.png | Scene 5 ambush, Scene 6; bg of battle sl2-ch1-9-002 |
+| 9.png | Rolan’s Last Stand - Farewell.png | Scene 6 CG-07 (sprite-less) |
+| 10.png | Rolan’s Last Stand - Rest.png | Scene 6 CG-07 (sprite-less) |
+| 11.png | Alexander’s Private Chamber.png | Scenes 7–8; bg of battle sl2-ch1-9-003 |
+| 12.png | Enough Bloodshed.png | Scene 8 CG-08 (sprite-less) |

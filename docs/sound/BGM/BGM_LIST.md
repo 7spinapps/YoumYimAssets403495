@@ -40,10 +40,15 @@ Named tracks that were renamed to the `bgmNN.mp3` scheme. Transcripts reference 
 | bgm135.mp3 | Prophet of the Tower | Storyline2 ch-1_6 (Scene 3, from Damien drawing his card through the Damien card battle; script name "Boss Battle — Damien") |
 | bgm136.mp3 | A Court of Indulgence | Storyline2 ch-1_7 (Scene 1, the nobles' courtyard and Yida's performance) |
 | bgm137.mp3 | Secrets in the Dark | Storyline2 ch-1_7 (Scene 2, the spy contact in the cellar) |
-| bgm138.mp3 | Imperial Pursuit | Storyline2 ch-1_7 (Scene 3, the patrol encounter through the Imperial Patrol card battle) |
-| bgm139.mp3 | A Resolve Rekindled | Storyline2 ch-1_7b (chapter ending), ch-1_8 (Scenes 1–2; script name "A Rekindled Resolve") |
-| bgm140.mp3 | Tactical Preparation | Storyline2 ch-1_8 (Scene 3, the assault plan) |
-| bgm141.mp3 | Imperial Resolve | Storyline2 ch-1_8 (Scene 4, Klein and the Crimson Knights) |
+| bgm138.mp3 | Imperial Pursuit | Storyline2 ch-1_7 (Scene 3, the patrol encounter through the Imperial Patrol card battle), ch-1_9b (Scene 5, the Royal Guard ambush and its card battle) |
+| bgm139.mp3 | A Resolve Rekindled | Storyline2 ch-1_7b (chapter ending), ch-1_8 (Scenes 1–2; script name "A Rekindled Resolve"), ch-1_9d (Scene 9, chapter ending) |
+| bgm140.mp3 | Tactical Preparation | Storyline2 ch-1_8 (Scene 3, the assault plan), ch-1_9b (Scene 5, the upper corridor; script name "Suspenseful Combat Preparation") |
+| bgm141.mp3 | Imperial Resolve | Storyline2 ch-1_8 (Scene 4, Klein and the Crimson Knights), ch-1_9c (Scene 7, Alexander's chamber until Ian draws) |
 | bgm142.mp3 | A Shadow Approaches | Storyline2 ch-1_8 (Scene 5, Ian and Damien on the balcony) |
 | bgm143.mp3 | Suspicion in the Dark | Storyline2 ch-1_8 (Scene 6, Damien reads the sealed letter, until the stabbing) |
 | bgm144.mp3 | Death | Storyline2 ch-1_8 (Scene 6, after Damien falls, until the bloodied Death card) |
+| bgm145.mp3 | Beneath the Capital | Storyline2 ch-1_9 / 9b (Scenes 1–3, the sewer infiltration and the knights battle; script name "Tactical Preparation") |
+| bgm146.mp3 | A Long-Awaited Reunion | Storyline2 ch-1_9b (Scene 4, freeing Yida; script name "A Quiet Resolve") |
+| bgm147.mp3 | Rolan's Last Stand | Storyline2 ch-1_9c (Scene 6, Rolan's death; script name "Tragic Battle Aftermath") |
+| bgm148.mp3 | The Wandering Blade | Storyline2 ch-1_9c (Scene 7, from Ian drawing his weapon through the Ian card battle) |
+| bgm149.mp3 | Enough Bloodshed | Storyline2 ch-1_9d (Scene 8, Ian is spared; script name "A Quiet Resolve") |
