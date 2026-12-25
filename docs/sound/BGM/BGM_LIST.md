@@ -53,8 +53,8 @@ Named tracks that were renamed to the `bgmNN.mp3` scheme. Transcripts reference 
 | bgm148.mp3 | The Wandering Blade | Storyline2 ch-1_9c (Scene 7, from Ian drawing his weapon through the Ian card battle) |
 | bgm149.mp3 | Enough Bloodshed | Storyline2 ch-1_9d (Scene 8, Ian is spared; script name "A Quiet Resolve"), ch-1_10b (Scene 5, A Future Reclaimed; script name "A Quiet Resolve") |
 | bgm150.mp3 | Harvest Festival | Storyline2 ch-1_9 (Scene 1 opening, the festival above the city) |
-| bgm151.mp3 | Emperor of Solomon | Storyline2 ch-1_10 (Scene 2, the throne room until Alexander raises his weapon) |
-| bgm152.mp3 | The Emperor's Last Stand | Storyline2 ch-1_10 / 10b (from Alexander raising his weapon through the Alexander card battle and his defeat; script name "Imperial Resolve — Battle Version") |
+| bgm151.mp3 | Emperor of Solomon | Storyline2 ch-1_10 / 10b (from Alexander raising his weapon through the Alexander card battle and his defeat; script name "Imperial Resolve — Battle Version") |
+| bgm152.mp3 | The Emperor's Last Stand | Storyline2 ch-1_10 (Scene 2, the throne room until Alexander raises his weapon) |
 | bgm153.mp3 | The Kingdom We Once Knew | Storyline2 ch-1_10b (Scene 4, the Amber Court and the reconciliation; script name "The Weight of History") |
 | bgm154.mp3 | Sudden Betrayal | Storyline2 ch-1_10b (Scene 6, the arrow volley) |
 | bgm155.mp3 | Broken Trust | Storyline2 ch-1_10b (Scene 6, from Klein's first line to the chapter ending) |
