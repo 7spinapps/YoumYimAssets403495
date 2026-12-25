@@ -17,3 +17,6 @@ Original file names of the Chapter 9 backgrounds (transcript/Storyline2/en/ch-1_
 | 11.png | Alexander’s Private Chamber.png | Scenes 7–8; bg of battle sl2-ch1-9-003 |
 | 12.png | Enough Bloodshed.png | Scene 8 CG-08 (sprite-less) |
 | 13.png | Twilight Festival in the Grand Capital.png | Opening of Scene 1, before the sewer entrance (added later, so out of order) |
+| 14.png | Main Hall - Outside the Throne Room.png | Scene 9, "The throne room awaited." |
+
+Cutaways reuse earlier art: ch1-5/1, 3, 5, 6, 10; ch1-3/1; ch1-7/1, 2, 4; ch1-8/1, 2.
