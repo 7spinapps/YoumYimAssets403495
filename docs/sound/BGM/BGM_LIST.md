@@ -36,14 +36,14 @@ Named tracks that were renamed to the `bgmNN.mp3` scheme. Transcripts reference 
 | bgm131.mp3 | Defiance in the Streets | Storyline2 ch-1_5 / 5b (Vestra, from Kazuma's and Rolan's challenges through each street battle) |
 | bgm132.mp3 | The Ominous Card | Storyline2 ch-1_5c (Scene 5, the tarot chamber and The Tower), ch-1_6 (Scene 2 tarot chamber) |
 | bgm133.mp3 | A Fox in the Shadows | Storyline2 ch-1_6 (Scene 1, Klein's arrival at the moonlit clearing) |
-| bgm134.mp3 | Echoes of the Fallen | Storyline2 ch-1_6 (Scene 3, Kuro and Damien's confrontation), ch-1_6b (Scene 4, Yida's reflection through the chapter ending; script name "Echoes of Resistance") |
+| bgm134.mp3 | Echoes of the Fallen | Storyline2 ch-1_6 (Scene 3, Kuro and Damien's confrontation), ch-1_6b (Scene 4, Yida's reflection through the chapter ending; script name "Echoes of Resistance"), ch-1_10b (Scene 3, after Alexander falls, from "Damien's prophecy") |
 | bgm135.mp3 | Prophet of the Tower | Storyline2 ch-1_6 (Scene 3, from Damien drawing his card through the Damien card battle; script name "Boss Battle — Damien") |
 | bgm136.mp3 | A Court of Indulgence | Storyline2 ch-1_7 (Scene 1, the nobles' courtyard and Yida's performance) |
 | bgm137.mp3 | Secrets in the Dark | Storyline2 ch-1_7 (Scene 2, the spy contact in the cellar) |
 | bgm138.mp3 | Imperial Pursuit | Storyline2 ch-1_7 (Scene 3, the patrol encounter through the Imperial Patrol card battle), ch-1_9b (Scene 5, the Royal Guard ambush and its card battle) |
 | bgm139.mp3 | A Resolve Rekindled | Storyline2 ch-1_7b (chapter ending), ch-1_8 (Scenes 1–2; script name "A Rekindled Resolve"), ch-1_9d (Scene 9, chapter ending) |
 | bgm140.mp3 | Tactical Preparation | Storyline2 ch-1_8 (Scene 3, the assault plan), ch-1_9 / 9b (the knights battle through Scene 3; Scene 5, the upper corridor, script name "Suspenseful Combat Preparation") |
-| bgm141.mp3 | Imperial Resolve | Storyline2 ch-1_8 (Scene 4, Klein and the Crimson Knights), ch-1_9c (Scene 7, Alexander's chamber until Ian draws) |
+| bgm141.mp3 | Imperial Resolve | Storyline2 ch-1_8 (Scene 4, Klein and the Crimson Knights), ch-1_9c (Scene 7, Alexander's chamber until Ian draws), ch-1_10 (Scene 1, before the throne room gates) |
 | bgm142.mp3 | A Shadow Approaches | Storyline2 ch-1_8 (Scene 5, Ian and Damien on the balcony) |
 | bgm143.mp3 | Suspicion in the Dark | Storyline2 ch-1_8 (Scene 6, Damien reads the sealed letter, until the stabbing) |
 | bgm144.mp3 | Death | Storyline2 ch-1_8 (Scene 6, after Damien falls, until the bloodied Death card) |
@@ -51,5 +51,10 @@ Named tracks that were renamed to the `bgmNN.mp3` scheme. Transcripts reference 
 | bgm146.mp3 | A Long-Awaited Reunion | Storyline2 ch-1_9b (Scene 4, freeing Yida; script name "A Quiet Resolve") |
 | bgm147.mp3 | Rolan's Last Stand | Storyline2 ch-1_9c (Scene 6, Rolan's death; script name "Tragic Battle Aftermath") |
 | bgm148.mp3 | The Wandering Blade | Storyline2 ch-1_9c (Scene 7, from Ian drawing his weapon through the Ian card battle) |
-| bgm149.mp3 | Enough Bloodshed | Storyline2 ch-1_9d (Scene 8, Ian is spared; script name "A Quiet Resolve") |
+| bgm149.mp3 | Enough Bloodshed | Storyline2 ch-1_9d (Scene 8, Ian is spared; script name "A Quiet Resolve"), ch-1_10b (Scene 5, A Future Reclaimed; script name "A Quiet Resolve") |
 | bgm150.mp3 | Harvest Festival | Storyline2 ch-1_9 (Scene 1 opening, the festival above the city) |
+| bgm151.mp3 | Emperor of Solomon | Storyline2 ch-1_10 (Scene 2, the throne room until Alexander raises his weapon) |
+| bgm152.mp3 | The Emperor's Last Stand | Storyline2 ch-1_10 / 10b (from Alexander raising his weapon through the Alexander card battle and his defeat; script name "Imperial Resolve — Battle Version") |
+| bgm153.mp3 | The Kingdom We Once Knew | Storyline2 ch-1_10b (Scene 4, the Amber Court and the reconciliation; script name "The Weight of History") |
+| bgm154.mp3 | Sudden Betrayal | Storyline2 ch-1_10b (Scene 6, the arrow volley) |
+| bgm155.mp3 | Broken Trust | Storyline2 ch-1_10b (Scene 6, from Klein's first line to the chapter ending) |
