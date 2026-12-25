@@ -52,3 +52,4 @@ Named tracks that were renamed to the `bgmNN.mp3` scheme. Transcripts reference 
 | bgm147.mp3 | Rolan's Last Stand | Storyline2 ch-1_9c (Scene 6, Rolan's death; script name "Tragic Battle Aftermath") |
 | bgm148.mp3 | The Wandering Blade | Storyline2 ch-1_9c (Scene 7, from Ian drawing his weapon through the Ian card battle) |
 | bgm149.mp3 | Enough Bloodshed | Storyline2 ch-1_9d (Scene 8, Ian is spared; script name "A Quiet Resolve") |
+| bgm150.mp3 | Harvest Festival | Storyline2 ch-1_9 (Scene 1 opening, the festival above the city) |
