@@ -4,7 +4,7 @@ Named tracks that were renamed to the `bgmNN.mp3` scheme. Transcripts reference 
 
 | File | Title | Used in |
 |------|-------|---------|
-| bgm102.mp3 | The Last Stand — Kuro's Theme | ch-1_12 (Kuro's last stand; replaced bgm40), ch-3_12 (Kazuma's explanation montage, from "การต่อสู้" until "การสูญเสีย") |
+| bgm102.mp3 | The Last Stand — Kuro's Theme | ch-1_12 (Kuro's last stand; replaced bgm40), ch-3_12 (Kazuma's explanation montage, from "การต่อสู้" until "การสูญเสีย"), Storyline2 ch-1_11b (Scenes 3–4, Kuro holds the enemy back until the lever breaks; Scene 5, his last fight) |
 | bgm103.mp3 | The Knight Who Cannot Die — Kuro's Theme | ch-3_3 (Kuro awakens in the Ashveld armory), ch-3_15 (Titania describes the black armor, entries 130–157) |
 | bgm104.mp3 | The Blackened Knight v1 — Kuro's Theme | ch-3_3 (Kuro loses it, from bg ch3-3/17) |
 | bgm105.mp3 | The Masquerade of Madness — Kefka's Theme | ch-1_14 (from "แต่อยู่ในแผนของข้า" to the end, replaced bgm42), ch-2_9c, ch-2_10, ch-2_11 (Kefka appears; replaced bgm77), ch-3_1 (Kazuma retells the Kefka fight, entries 9–82), ch-3_12 (Alex's memory fragment 2, Morgan's death, from the title card until "ความเงียบ") |
@@ -57,4 +57,8 @@ Named tracks that were renamed to the `bgmNN.mp3` scheme. Transcripts reference 
 | bgm152.mp3 | The Emperor's Last Stand | Storyline2 ch-1_10 (Scene 2, the throne room until Alexander raises his weapon) |
 | bgm153.mp3 | The Kingdom We Once Knew | Storyline2 ch-1_10b (Scene 4, the Amber Court and the reconciliation; script name "The Weight of History") |
 | bgm154.mp3 | Sudden Betrayal | Storyline2 ch-1_10b (Scene 6, the arrow volley) |
-| bgm155.mp3 | Broken Trust | Storyline2 ch-1_10b (Scene 6, from Klein's first line to the chapter ending) |
+| bgm155.mp3 | Broken Trust | Storyline2 ch-1_10b (Scene 6, from Klein's first line to the chapter ending), Storyline2 ch-1_11 (Scene 2, Klein explains his betrayal), ch-1_11b (Klein refuses to yield) |
+| bgm156.mp3 | A Warrior's End | Storyline2 ch-1_11b (Scene 5, from the arrow that kills Kuro to the chapter ending) |
+| bgm157.mp3 | The Usurper's Triumph | Storyline2 ch-1_11 (Scene 1, Klein gloats over his plan) |
+| bgm158.mp3 | The Arrow of Ambition — Klein's Boss Battle | Storyline2 ch-1_11 (Scene 3, through the Klein card battle) |
+| bgm159.mp3 | Beyond the Stone Door | Storyline2 ch-1_11b (Scene 4, Kazuma breaks down at the sealed door) |
