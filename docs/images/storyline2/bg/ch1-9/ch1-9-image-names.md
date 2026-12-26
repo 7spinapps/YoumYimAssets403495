@@ -1,3 +1,5 @@
+| 9-flashback.png | (made from 9.png) | Scenes 8–9, memories of Rolan: faded colors, glow, hazy edges |
+| 10-flashback.png | (made from 10.png) | Scene 8, memory of Rolan, same effect |
 # Storyline2 ch1-9 image names
 
 Original file names of the Chapter 9 backgrounds (transcript/Storyline2/en/ch-1_9.json, 9b, 9c, 9d), numbered by first appearance.
