@@ -10,9 +10,9 @@ Original file names of the Chapter 11 backgrounds (transcript/Storyline2/en/ch-1
 | 3.png | Ruined Cathedral Hidden Passage.png | Scene 4, the passage opens (with sprites) |
 | 4.png | Swordsman’s Stand in the Cathedral.png | Scene 4 CG, Kazuma looks back at Kuro fighting |
 | 5.png | Wounded Warrior in the Cathedral Battlefield.png | Scene 4 CG, Kuro glances over his shoulder |
-| 6.png | Turn back to break the lever.png | Scene 4 CG, he turns toward the passage and reaches for the lever |
-| 7.png | Closing Gate, Final Stand.png | Scene 4 CG, he pulls the lever, "Take care of them." |
-| 8.png | Defiant Swordsman Beneath the Closing Gate.png | Scene 4 CG, "No! Kuro, stop!" |
+| 6.png | Closing Gate, Final Stand.png | Scene 4 CG, he pulls the lever, "Take care of them." |
+| 7.png | Defiant Swordsman Beneath the Closing Gate.png | Scene 4 CG, he turns to face the enemies as the door closes |
+| 8.png | Turn back to break the lever.png | Scene 4 CG, after the door seals, he turns back and breaks the lever |
 | 9.png | Kazuma pounding on stone door.png | Scene 4 CG, Kazuma pounds on the sealed door |
 | 10.png | Torchlit Gothic Castle Corridor.png | Scene 4, inside the hidden passage (with sprites) |
 | 11.png | Comfort in the Cold Stone Corridor.png | Scene 4 CG, Yida comforts Kazuma |
