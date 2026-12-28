@@ -45,7 +45,7 @@ Named tracks that were renamed to the `bgmNN.mp3` scheme. Transcripts reference 
 | bgm140.mp3 | Tactical Preparation | Storyline2 ch-1_8 (Scene 3, the assault plan), ch-1_9 / 9b (the knights battle through Scene 3; Scene 5, the upper corridor, script name "Suspenseful Combat Preparation") |
 | bgm141.mp3 | Imperial Resolve | Storyline2 ch-1_8 (Scene 4, Klein and the Crimson Knights), ch-1_9c (Scene 7, Alexander's chamber until Ian draws), ch-1_10 (Scene 1, before the throne room gates) |
 | bgm142.mp3 | A Shadow Approaches | Storyline2 ch-1_8 (Scene 5, Ian and Damien on the balcony) |
-| bgm143.mp3 | Suspicion in the Dark | Storyline2 ch-1_8 (Scene 6, Damien reads the sealed letter, until the stabbing) |
+| bgm143.mp3 | Suspicion in the Dark | Storyline2 ch-1_8 (Scene 6, Damien reads the sealed letter, until the stabbing), ch-1_12 (Scene 3, Ian in prison) |
 | bgm144.mp3 | Death | Storyline2 ch-1_8 (Scene 6, after Damien falls, until the bloodied Death card) |
 | bgm145.mp3 | Beneath the Capital | Storyline2 ch-1_9 (Scene 1, the sewer entrance until the knights battle) |
 | bgm146.mp3 | A Long-Awaited Reunion | Storyline2 ch-1_9b (Scene 4, freeing Yida; script name "A Quiet Resolve") |
@@ -62,3 +62,8 @@ Named tracks that were renamed to the `bgmNN.mp3` scheme. Transcripts reference 
 | bgm157.mp3 | The Usurper's Triumph | Storyline2 ch-1_11 (Scene 1, Klein gloats over his plan) |
 | bgm158.mp3 | The Arrow of Ambition — Klein's Boss Battle | Storyline2 ch-1_11 (Scene 3, through the Klein card battle) |
 | bgm159.mp3 | Beyond the Stone Door | Storyline2 ch-1_11b (Scene 4, Kazuma breaks down at the sealed door) |
+| bgm160.mp3 | Victor's Burden | Storyline2 ch-1_12 (Scene 1, Klein before the throne) |
+| bgm161.mp3 | The Kingdom's New Story | Storyline2 ch-1_12 (Scene 2, the proclamation in the central plaza) |
+| bgm162.mp3 | Solomon Reborn | Storyline2 ch-1_12 (Scene 4, the kingdom recovers) |
+| bgm163.mp3 | The Crown of Solomon | Storyline2 ch-1_12 (Scene 5, the coronation) |
+| bgm164.mp3 | The Revenant's Judgment — Vengeful Kuro's Theme | Storyline2 ch-1_12 (Scene 5, from the dark mist until Kuro vanishes) |
