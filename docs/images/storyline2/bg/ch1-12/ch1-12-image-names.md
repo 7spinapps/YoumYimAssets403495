@@ -25,5 +25,6 @@ Original file names of the Chapter 12 backgrounds (transcript/Storyline2/en/ch-1
 | 19.png | Shadowy Usurper Before the Fallen Crown.png | Scene 5 CG, Kuro unravels (dissolves from 18) |
 | 20.png | Dissipating Shadows in the Throne Room.png | Scene 5 CG, only mist remains (dissolves from 19) |
 | 21.png | Sunlit Grand Cathedral Hall.png | Scene 6, the hidden passage opens (with sprites) |
+| 22.png | Fallen Crown in the Royal Throne Room.png | Scene 6 CG, Gredo stares at Klein's body |
 
 Scene 1 reuses ch1-10/7. Cutaways reuse ch1-5/8, ch1-6/1, ch1-6/2, ch1-7/4, ch1-8/3, ch1-9/11, ch1-11/14, storyline2/intro/2 and 4.
