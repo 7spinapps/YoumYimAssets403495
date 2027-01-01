@@ -9,12 +9,12 @@ Named tracks that were renamed to the `bgmNN.mp3` scheme. Transcripts reference 
 | bgm104.mp3 | The Blackened Knight v1 — Kuro's Theme | ch-3_3 (Kuro loses it, from bg ch3-3/17) |
 | bgm105.mp3 | The Masquerade of Madness — Kefka's Theme | ch-1_14 (from "แต่อยู่ในแผนของข้า" to the end, replaced bgm42), ch-2_9c, ch-2_10, ch-2_11 (Kefka appears; replaced bgm77), ch-3_1 (Kazuma retells the Kefka fight, entries 9–82), ch-3_12 (Alex's memory fragment 2, Morgan's death, from the title card until "ความเงียบ"), Storyline2 ch-1_13 (Scene 3 and Scene 4, until Kefka names himself a Calamity) |
 | bgm106.mp3 | The Mad Collapse — Kefka's Final Phase Battle Theme| ch-2_10 (battle vs Kefka, ch2-10-001; replaced bgm78), ch-3_1 (retelling, from Neme forcing Kefka back, entries 83–100) |
-| bgm107.mp3 | Council of Catastrophes — Calamities' Theme | ch-3_0 (opening scene, the Calamities' council in the Void), ch-3_9 (whole chapter, Lahabrea and Famine in the Void), Storyline2 ch-1_13 (from "I am... a Calamity" to the end of Act 1) |
+| bgm107.mp3 | Council of Catastrophes — Calamities' Theme | ch-3_0 (opening scene, the Calamities' council in the Void), ch-3_9 (whole chapter, Lahabrea and Famine in the Void), Storyline2 ch-1_13 (from "I am... a Calamity" to the end of Act 1), Storyline2 ch-2_0 (Scene 2, the name Calamities; Scenes 8–9, the contract until the council departs) |
 | bgm108.mp3 | The Architect of Ruin — Lahabrea's Theme | ch-3_0 (Lahabrea's experiment in the Forgotten Sanctum, from bg ch3-0-1/10), ch-3_15 (Titania's flashback from Lahabrea's visit, 89–119) |
 | bgm109.mp3 | The Corin Forest — Titania's Domain Theme | ch-3_1 (opening walk, and from entry 101 after the retelling), ch-3_15 (forest healing opening 2–8, night campfire 159–181) |
 | bgm110.mp3 | The Withered Forest — Famine's Domain Theme | ch-3_1 (from bg ch3-1/1, the rotten inner forest, entry 162), ch-3_2 (whole chapter except the Titania flashback, entries 44–55) |
 | bgm111.mp3 | Queen of the Enchanted Court — Titania's Theme | ch-3_2 (Lumine's flashback of Titania, bg ch3-2/2–3, entries 44–55), ch-3_15 (Titania's court 34–84, morning farewell 191–222) |
-| bgm112.mp3 | Beyond the Veil of Creation — Lahabrea's Theme | ch-3_5 (whole chapter, Alex chained in the Silent Void), ch-3_15 (after the flashback, 120–129) |
+| bgm112.mp3 | Beyond the Veil of Creation — Lahabrea's Theme | ch-3_5 (whole chapter, Alex chained in the Silent Void), ch-3_15 (after the flashback, 120–129), Storyline2 ch-2_0 (ending, Lahabrea alone) |
 | bgm113.mp3 | The Hollow Queen — Famine's Theme | ch-3_7c (Famine appears on her throne, entry 17 "นาง" → until the boss battle) |
 | bgm114.mp3 | The Garden That Forgot to Bloom — Famine's Battle Theme | ch-3_7c (boss battle vs Famine, ch3-7-003, from the battle entry 125) |
 | bgm115.mp3 | Forgotten Hope | ch-3_11 (the amnesia sinks in for Kazuma, "น้ำหนักนั้นตกลงมา" entry 256 → end) |
@@ -70,3 +70,5 @@ Named tracks that were renamed to the `bgmNN.mp3` scheme. Transcripts reference 
 | bgm165.mp3 | The Aftermath | Storyline2 ch-1_13 (Scene 1 opening, the hall after Kuro vanishes) |
 | bgm166.mp3 | The Uninvited Guest | Storyline2 ch-1_13 (from the Avalonians' arrival until Kefka lifts a finger) |
 | bgm167.mp3 | Marionette Dance — Kefka's Authority Theme | Storyline2 ch-1_13 (Scene 2, the puppet knight and Kefka's claim to the kingdom) |
+| bgm168.mp3 | Beyond the Worlds | Storyline2 ch-2_0 (Scene 1, the council gathers; Scenes 5–6, the portals and Velka's judgment) |
+| bgm169.mp3 | Divine Civilization and Forbidden Research | Storyline2 ch-2_0 (Scenes 3–4, the gods' technology and Hells; Scene 7, the golden pillars) |
